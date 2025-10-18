@@ -1,0 +1,13 @@
+@startuml
+actor User
+participant "Knowledge Manager" as KM
+participant "Service Desk" as SD
+participant "Knowledge Base" as KB
+
+User -> SD : Request for Knowledge
+SD -> KM : Forward Request
+KM -> KB : Search for Knowledge
+KB --> KM : Knowledge Found
+KM -> SD : Provide Knowledge
+SD -> User : Deliver Knowledge
+@enduml
